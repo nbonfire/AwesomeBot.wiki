@@ -22,13 +22,13 @@ So let's get started: head over to the [My Applications page](https://discordapp
 
 ![adding a bot application](http://i.imgur.com/TEo2Hed.png)
 
-The bot name can be anything you wish, other than "AwesomeBot" or anything similar that might cause confusion between your instance and the official version. The redirect URI should ideally be the endpoint for wherever you're hosting the bot or the link to your fork of this repo on GitHub. You may choose an app icon or write a description, but these will not be carried over into your bot. Once you're done, you'll be taken to the info page for your new bot application, which looks something like this:
+The bot name can be anything you wish, other than "AwesomeBot" or anything similar that might cause confusion between your instance and the official version. The redirect URI should ideally be the endpoint for wherever you're hosting the bot or the link to your fork of this repo on GitHub. You may choose an app icon or write a description, but these will not be carried over into your bot. Once you're done, you'll be taken to the info page for your new bot application. Next you need to create a new bot user. After that, the info page looks something like this:
 
 ![bot info page](http://i.imgur.com/d3IBy9p.png)
 
 Open `auth.json` in the bot directory and fill in the values for `token` and `client_id` with the credentials for your Discord bot application. Make sure to include the existing quotation marks. You can include the URL for the bot's avatar if you want, but this can be changed at any time via the [maintainer console](Configuration#maintainer-console).
 
-**Important to note:** [Recent API changes](https://github.com/hammerandchisel/discord-api-docs/issues/119) require you to prefix your 'token' with "Bot " (make sure to keep that blank space between "Bot" and your actual token).
+**Important to note:** [Recent API changes](https://github.com/hammerandchisel/discord-api-docs/issues/119) require you to prefix your 'token' with "Bot " (make sure to keep that blank space between "Bot" and your actual token). Capitalization is important.
 
 Now that we have the bot account ready, we can get all our API keys...
 
