@@ -1,6 +1,6 @@
 This wiki page will guide you through setting up *your own instance* of AwesomeBot, from start to finish!
 
-But you might be wondering whether it's a good idea to make your own AwesomeBot. There's a perfectly good [official AwesomeBot](https://discordapp.com/oauth2/authorize?&client_id=168130366450827264&scope=bot&permissions=0) available for use, but we've [open sourced](https://tldrlegal.com/license/creative-commons-attribution-noncommercial-(cc-nc)) the bot for people who want to modify him beyond [extensions](Extensions). Perhaps you want to change his name, icon, or implement powerful, application-specific commands.
+But you might be wondering whether it's a good idea to make your own AwesomeBot. There's a perfectly good [official AwesomeBot](https://discord.com/oauth2/authorize?&client_id=168130366450827264&scope=bot&permissions=0) available for use, but we've [open sourced](https://tldrlegal.com/license/creative-commons-attribution-noncommercial-(cc-nc)) the bot for people who want to modify him beyond [extensions](Extensions). Perhaps you want to change his name, icon, or implement powerful, application-specific commands.
 
 **Important**: We provide no support for anything self-host related in our official Discord server. We did not create the bot with the intention of letting other people self-host it. It is open-source so that you can if you want, but you are on your own.  Even if the issue is code related, you are still on your own to resolve it.
 
@@ -16,9 +16,9 @@ Getting Started
 Creating A Bot Account
 ----------------------
 
-AwesomeBot recently migrated to the official Discord API, which requires bots to operate from a special bot account that has certain [restrictions and advantages](https://discordapp.com/developers/docs/topics/oauth2#bot-vs-user-accounts) compared to a normal use account. If you run a bot from a normal account, it __will__ be suspended, so...don't do that.
+AwesomeBot recently migrated to the official Discord API, which requires bots to operate from a special bot account that has certain [restrictions and advantages](https://discord.com/developers/docs/topics/oauth2#bot-vs-user-accounts) compared to a normal use account. If you run a bot from a normal account, it __will__ be suspended, so...don't do that.
 
-So let's get started: head over to the [My Applications page](https://discordapp.com/developers/applications/me) in the Discord Developers section and click "New Application". You'll be taken to a page that looks like this:
+So let's get started: head over to the [My Applications page](https://discord.com/developers/applications/me) in the Discord Developers section and click "New Application". You'll be taken to a page that looks like this:
 
 ![adding a bot application](http://i.imgur.com/TEo2Hed.png)
 
@@ -88,7 +88,7 @@ Joining A Server
 You'll notice that the bot, while up and running, is basically useless at this point. To *really* start using it, you have to add it to a server. To do that, find your bot's OAuth URL. It will look something like this:
 
 ```
-https://discordapp.com/oauth2/authorize?&client_id=YOUR_BOTS_CLIENT_ID&scope=bot&permissions=0
+https://discord.com/oauth2/authorize?&client_id=YOUR_BOTS_CLIENT_ID&scope=bot&permissions=0
 ```
 
 Make sure to replace `YOUR_BOTS_CLIENT_ID` with the Client ID found on your Discord bot app's info page. Go to the URL in a web browser, and you'll be able to add your bot to a server (**you must have the "Manage Server" permission**):
